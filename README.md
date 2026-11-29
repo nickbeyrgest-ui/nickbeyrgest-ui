@@ -1,76 +1,55 @@
-<div align="center">
+<p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png">
     <img src="assets/branding/studio-hero.png" alt="Marvollo Studio — independent game development" width="100%">
   </picture>
-</div>
-
-<p align="center">
-  <strong>Independent Game Development</strong><br>
-  <em>Atmospheric worlds. Meaningful choices.</em>
 </p>
 
 <p align="center">
-  Marvollo Studio is an independent game development project focused on atmospheric, story-driven RPGs.<br>
-  We create worlds where exploration, character development and meaningful choices shape the player's journey.
+  We make story-driven RPGs shaped by exploration, character growth and the choices you make.
 </p>
 
 <p align="center">
-  <a href="https://marvollostudio.com"><img src="assets/buttons/website.png" height="48" alt="Official website"></a>
-  <a href="https://marvollostudio.itch.io/"><img src="assets/buttons/itch.png" height="48" alt="Marvollo Studio on itch.io"></a>
-  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog"><img src="assets/buttons/devlog.png" height="48" alt="Development journal"></a>
+  <a href="https://marvollostudio.com"><img src="assets/buttons/website.png" height="40" alt="Official website"></a>
+  <a href="https://marvollostudio.itch.io/"><img src="assets/buttons/itch.png" height="40" alt="Marvollo Studio on itch.io"></a>
 </p>
 
-<p align="center"><img src="assets/branding/divider.svg" alt="" width="100%"></p>
-
-<h2 align="center">Our Worlds</h2>
-
-<p align="center"><em>One studio. Many worlds.</em></p>
+## Saltshore / Соль на ладонях
 
 <p align="center">
   <a href="https://marvollostudio.itch.io/saltshore">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/saltshore/hero-fog-poster.png">
-      <img src="assets/saltshore/hero-fog.gif" alt="Saltshore — a dark fantasy RPG by Marvollo Studio" width="100%">
+      <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/saltshore/hero-tide.webp">
+      <img src="assets/saltshore/hero.png" alt="Discover Saltshore on itch.io" width="100%">
     </picture>
   </a>
 </p>
 
-### Saltshore / Соль на ладонях
+**A dark fantasy RPG about survival, discovery and the consequences of your choices.**
 
-A story-driven dark fantasy RPG about survival, discovery and the consequences of your choices.
-
-After surviving a shipwreck, Mira finds herself stranded on an unfamiliar shore. Her journey is shaped by exploration, character development and the decisions she makes.
-
-**Genre:** Dark Fantasy RPG · **Status:** In development  
-**Planned first release:** December 31, 2026 · **Initial version content:** approximately 1–2 hours  
-**Distribution:** Free · **Audience:** 18+
-
-<sub>The first public version is a focused 1–2 hour experience. The full game will be significantly larger and will continue to evolve after release.</sub>
+After a shipwreck, Mira washes up on an unfamiliar shore. Where she goes, who she becomes and what she leaves behind depend on the choices you make.
 
 <p>
-  <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/discover-saltshore.png" height="48" alt="Discover Saltshore"></a>
-  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog"><img src="assets/buttons/devlog.png" height="48" alt="Development journal"></a>
+  <strong>In development</strong> · Free · 18+<br>
+  <strong>Planned first release:</strong> December 31, 2026 · Approximately 1–2 hours of play, with more planned for the full game.
 </p>
 
-#### From the current build
+<p>
+  <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/discover-saltshore.png" height="40" alt="Discover Saltshore on itch.io"></a>
+  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog"><img src="assets/buttons/devlog.png" height="40" alt="Read the Saltshore development journal"></a>
+</p>
 
-<sub>Actual in-game frames from the Russian-language development build. English localization is not confirmed.</sub>
+### From the development build
 
 <p align="center">
-  <img src="assets/saltshore/screenshot-01.png" alt="Saltshore gameplay — the forest edge" width="49%">
-  <img src="assets/saltshore/screenshot-02.png" alt="Saltshore — the title screen" width="49%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/saltshore/gallery-mobile.webp">
+    <img src="assets/saltshore/gallery.webp" alt="Two Saltshore screenshots. Mira wakes on the shore among the wreckage, then explores the forest edge." width="100%">
+  </picture>
 </p>
 
-<p align="center"><img src="assets/branding/divider.svg" alt="" width="100%"></p>
+<p align="center">
+<a href="assets/saltshore/awakening.png">Open Awakening</a> · <a href="assets/saltshore/screenshot-01.png">Open Forest Edge</a><br>
+Screenshots from the Russian-language build. English localization is unconfirmed.</p>
 
-## Development Focus
-
-- Narrative design and worldbuilding
-- RPG mechanics and interactive systems
-- Game art and user experience
-- Development tools and automation
-
-<p align="center"><img src="assets/branding/divider.svg" alt="" width="100%"></p>
-
-<p align="center"><sub>MARVOLLO STUDIO · EST. 2026</sub></p>
+<p align="center"><picture><img src="assets/branding/divider.svg" alt="" width="100%"></picture></p>
