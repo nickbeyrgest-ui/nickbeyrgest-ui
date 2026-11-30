@@ -1,8 +1,10 @@
 <p align="center">
   <a href="https://marvollostudio.com/">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png?v=coast">
-      <img src="assets/branding/studio-hero.png?v=coast" alt="Marvollo Studio — independent game development" width="100%">
+      <source media="(max-width: 600px)" type="image/webp" srcset="assets/branding/studio-coast-mobile.webp">
+      <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png">
+      <source type="image/webp" srcset="assets/branding/studio-coast.webp">
+      <img src="assets/branding/studio-hero.png" alt="Marvollo Studio — independent game development" width="100%">
     </picture>
   </a>
 </p>
@@ -42,8 +44,8 @@ First public release planned for **December 31, 2026**, with **1–2 hours** of 
 <p align="center">
   <a href="assets/saltshore/awakening.png"><img src="assets/saltshore/gallery-shore.webp" width="380" alt="Waking on the shore — open the full screenshot of Mira beside the wreck"></a>
   <a href="assets/saltshore/screenshot-01.png"><img src="assets/saltshore/gallery-forest.webp" width="380" alt="The forest edge — open the full screenshot of Mira on the path"></a>
-  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/media/screens/pause-menu-mira.webp"><img src="assets/saltshore/gallery-mira.webp" width="380" alt="Mira’s character menu — open the full screenshot"></a>
-  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/media/screens/crafting-screen.webp"><img src="assets/saltshore/gallery-crafting.webp" width="380" alt="Crafting a stone cutter — open the full screenshot of the recipe and materials"></a>
+  <a href="https://raw.githubusercontent.com/nickbeyrgest-ui/saltshore-devlog/main/media/screens/pause-menu-mira.webp"><img src="assets/saltshore/gallery-mira.webp" width="380" alt="Mira’s character menu — open the full screenshot"></a>
+  <a href="https://raw.githubusercontent.com/nickbeyrgest-ui/saltshore-devlog/main/media/screens/crafting-screen.webp"><img src="assets/saltshore/gallery-crafting.webp" width="380" alt="Crafting a stone cutter — open the full screenshot of the recipe and materials"></a>
 </p>
 
 <p align="center">Screenshots from the Russian-language development build. <a lang="ru" href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/README.ru.md">Дневник разработки на русском</a></p>
