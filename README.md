@@ -1,17 +1,17 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png">
-    <img src="assets/branding/studio-hero.png" alt="Marvollo Studio — independent game development" width="100%">
-  </picture>
+  <a href="https://marvollostudio.com/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png?v=coast">
+      <img src="assets/branding/studio-hero.png?v=coast" alt="Marvollo Studio — independent game development" width="100%">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  We make story-driven RPGs shaped by exploration, character growth and the choices you make.
-</p>
+<p align="center">We make story-driven RPGs about finding your way in unfamiliar worlds.</p>
 
 <p align="center">
-  <a href="https://marvollostudio.com"><img src="assets/buttons/website.png" height="40" alt="Official website"></a>
-  <a href="https://marvollostudio.itch.io/"><img src="assets/buttons/itch.png" height="40" alt="Marvollo Studio on itch.io"></a>
+  <a href="https://marvollostudio.com/"><img src="assets/buttons/studio-site.png" height="44" alt="Official studio website"></a>
+  <a href="https://marvollostudio.itch.io/"><img src="assets/buttons/studio-itch.png" height="44" alt="Marvollo Studio on itch.io"></a>
 </p>
 
 ## Saltshore / Соль на ладонях
@@ -19,37 +19,33 @@
 <p align="center">
   <a href="https://marvollostudio.itch.io/saltshore">
     <picture>
-      <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/saltshore/hero-tide.webp">
-      <img src="assets/saltshore/hero.png" alt="Discover Saltshore on itch.io" width="100%">
+      <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/saltshore/hero-sea-mist-mobile.webp">
+      <source media="(max-width: 600px)" type="image/webp" srcset="assets/saltshore/hero-sea-mist-mobile-still.webp">
+      <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/saltshore/hero-sea-mist.webp">
+      <img src="assets/saltshore/hero-sea-mist-still.webp" alt="Saltshore — Mira above a misty coastline with ruined arches" width="100%">
     </picture>
   </a>
 </p>
 
-**A dark fantasy RPG about survival, discovery and the consequences of your choices.**
+Mira wakes on an unfamiliar shore among the wreckage of her ship. A forest path leads inland. Where she goes next and whom she trusts are up to you.
 
-After a shipwreck, Mira washes up on an unfamiliar shore. Where she goes, who she becomes and what she leaves behind depend on the choices you make.
-
-<p>
-  <strong>In development</strong> · Free · 18+<br>
-  <strong>Planned first release:</strong> December 31, 2026 · Approximately 1–2 hours of play, with more planned for the full game.
-</p>
+**Dark fantasy RPG** · In development · Free · 18+<br>
+First public release planned for **December 31, 2026**, with **1–2 hours** of play.
 
 <p>
-  <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/discover-saltshore.png" height="40" alt="Discover Saltshore on itch.io"></a>
-  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog"><img src="assets/buttons/devlog.png" height="40" alt="Read the Saltshore development journal"></a>
+  <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/saltshore.png" height="44" alt="Explore Saltshore on itch.io"></a>
+  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog"><img src="assets/buttons/journal.png" height="44" alt="Read the development journal"></a>
 </p>
 
-### From the development build
+### Inside the game
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/saltshore/gallery-mobile.webp">
-    <img src="assets/saltshore/gallery.webp" alt="Two Saltshore screenshots. Mira wakes on the shore among the wreckage, then explores the forest edge." width="100%">
-  </picture>
+  <a href="assets/saltshore/awakening.png"><img src="assets/saltshore/gallery-shore.webp" width="380" alt="Waking on the shore — open the full screenshot of Mira beside the wreck"></a>
+  <a href="assets/saltshore/screenshot-01.png"><img src="assets/saltshore/gallery-forest.webp" width="380" alt="The forest edge — open the full screenshot of Mira on the path"></a>
+  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/media/screens/pause-menu-mira.webp"><img src="assets/saltshore/gallery-mira.webp" width="380" alt="Mira’s character menu — open the full screenshot"></a>
+  <a href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/media/screens/crafting-screen.webp"><img src="assets/saltshore/gallery-crafting.webp" width="380" alt="Crafting a stone cutter — open the full screenshot of the recipe and materials"></a>
 </p>
 
-<p align="center">
-<a href="assets/saltshore/awakening.png">Open Awakening</a> · <a href="assets/saltshore/screenshot-01.png">Open Forest Edge</a><br>
-Screenshots from the Russian-language build. English localization is unconfirmed.</p>
+<p align="center">Screenshots from the Russian-language development build. <a lang="ru" href="https://github.com/nickbeyrgest-ui/saltshore-devlog/blob/main/README.ru.md">Дневник разработки на русском</a></p>
 
 <p align="center"><picture><img src="assets/branding/divider.svg" alt="" width="100%"></picture></p>
