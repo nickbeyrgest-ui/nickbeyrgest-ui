@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://marvollostudio.com/">
+  <a href="https://marvollostudio.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=saltshore_prelaunch&amp;utm_content=profile_readme">
     <picture>
       <source media="(max-width: 600px)" type="image/webp" srcset="assets/branding/studio-coast-mobile.webp">
       <source media="(max-width: 600px)" srcset="assets/branding/studio-hero-mobile.png">
@@ -12,7 +12,7 @@
 <p align="center">We make story-driven RPGs about finding your way in unfamiliar worlds.</p>
 
 <p align="center">
-  <a href="https://marvollostudio.com/"><img src="assets/buttons/studio-site.png" height="44" alt="Official studio website"></a>
+  <a href="https://marvollostudio.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=saltshore_prelaunch&amp;utm_content=profile_readme"><img src="assets/buttons/studio-site.png" height="44" alt="Official studio website"></a>
   <a href="https://marvollostudio.itch.io/"><img src="assets/buttons/studio-itch.png" height="44" alt="Marvollo Studio on itch.io"></a>
 </p>
 
@@ -32,7 +32,9 @@
 Mira wakes on an unfamiliar shore among the wreckage of her ship. A forest path leads inland. Where she goes next and whom she trusts are up to you.
 
 **Dark fantasy RPG** · In development · Free · 18+<br>
-First public release planned for **December 31, 2026**, with **1–2 hours** of play.
+The first public build is targeted for **December 31, 2026**. The date may change. No public build is available yet. Follow Marvollo Studio on itch.io for updates.
+
+<sub lang="ru">Публичной сборки пока нет. Ориентир для первой версии — 31 декабря 2026 года. Дата может измениться. Подписаться на новости можно на itch.io.</sub>
 
 <p>
   <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/saltshore.png" height="44" alt="Explore Saltshore on itch.io"></a>
