@@ -31,10 +31,10 @@
 
 Mira wakes on an unfamiliar shore among the wreckage of her ship. A forest path leads inland. Where she goes next and whom she trusts are up to you.
 
-**Dark fantasy RPG** · In development · Free · 18+<br>
-The first public build is targeted for **December 31, 2026**. The date may change. No public build is available yet. Follow Marvollo Studio on itch.io for updates.
+**Dark fantasy RPG** · In active development · Free · 18+<br>
+The first public build is targeted for **January 31, 2027**. The date may change. No public build is available yet. Follow Marvollo Studio on itch.io for updates.
 
-<sub lang="ru">Публичной сборки пока нет. Ориентир для первой версии — 31 декабря 2026 года. Дата может измениться. Подписаться на новости можно на itch.io.</sub>
+<sub lang="ru">Игра в активной разработке. Публичной сборки пока нет. Ориентир для первой версии — 31 января 2027 года. Дата может измениться. Подписаться на новости можно на itch.io.</sub>
 
 <p>
   <a href="https://marvollostudio.itch.io/saltshore"><img src="assets/buttons/saltshore.png" height="44" alt="Explore Saltshore on itch.io"></a>
